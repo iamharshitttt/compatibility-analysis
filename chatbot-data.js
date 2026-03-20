@@ -217,3 +217,4 @@ const CHATBOT_DATA = {
     "Ask with natural phrases like 'how compatible are they', 'what are the weak points', or 'tell me about bhakoot'."
   ]
 };
+
